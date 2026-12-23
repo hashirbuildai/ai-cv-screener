@@ -1,0 +1,6 @@
+{
+  "name": "HireFlow AI — AI CV Screener + Interview Scheduler",
+  "description": "Smart CV screening and automated interview scheduling platform for hiring agencies and companies in Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
